@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+/* Header */
+header{
+    background:#333;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+header h1{
+    margin:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Product Container */
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+/* Product Card */
+.product{
+background:white;
+width:200px;
+margin:15px;
+padding:10px;
+text-align:center;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.product img{
+width:100%;
+height:150px;
+}
+
+.product h3{
+margin:10px 0;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}
+
+button{
+background:green;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+/* Footer */
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Our Products</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="product.html">Products</a>
+<a href="contect.html">Contact</a>
+</nav>
+</header>
+
+
+
+<div class="container">
+
+<div class="product">
+<img src="Screenshot_2026-03-03-19-55-19-938-edit_com.android.chrome.jpg">
+<h3>Mobile</h3>
+<p class="price">₹12000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="Screenshot_2026-03-05-17-15-06-407-edit_com.android.chrome.jpg">
+<h3>Laptop</h3>
+<p class="price">₹45000</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="Screenshot_2026-03-03-19-57-05-981-edit_com.android.chrome.jpg">
+<h3>Headphones</h3>
+<p class="price">₹1500</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="Screenshot_2026-03-05-17-18-04-878-edit_com.android.chrome.jpg">
+<h3>Watch</h3>
+<p class="price">₹2000</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 My E-Commerce Website</p>
+</footer>
+
+</body>
+</html>
